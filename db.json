@@ -1,0 +1,16 @@
+{
+    "prefil":{
+        "nome":"Raiane",
+        "idade":17
+    },
+    "endereco":{
+        " rua":" rua Manul luiz barbosa",
+        "bairo": "estrada triginho",
+        "cpe": "83480000"
+        },
+        "escolaridade":{
+            "escola": "ceopa",
+            "curso":"ds",
+            "conclusao": "2026"
+        }
+}
