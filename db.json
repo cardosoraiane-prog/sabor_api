@@ -13,5 +13,9 @@
             "escola": "ceopa",
             "curso":"ds",
             "conclusao": "2026"
+        },
+        "nome da mã":{
+            "nome": "maria cristina",
+            "idade": 52
         }
 }
